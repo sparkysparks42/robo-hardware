@@ -1,0 +1,19 @@
+Quantity,Manufacturer Part Number,Manufacturer,Customer Reference,Description
+4,2961,Pololu,A1 A2,MAX14870 motor driver carrier
+2,INA226AIDGSR,Texas Instruments,U1,INA226 I2C power monitor MSOP-10
+2,LD1117S33TR,STMicroelectronics,U2,3.3V 800mA LDO SOT-223 (AMS1117 pinout)
+4,NTMD6N02R2G,onsemi,Q1 Q2,"Dual N-FET 20V SOIC-8, RDS(on) at 2.5V"
+10,SS14-E3/61T,Vishay,D1-D4,Schottky 40V 1A SMA
+4,EEE-FK1E101AP,Panasonic,C2 C6,100uF 25V alu electrolytic 8x6.2mm
+2,T491B226K010AT,KEMET,C5,22uF 10V tantalum case B 3528
+10,CL31B106KOHNNNE,Samsung Electro-Mechanics,C4,10uF 16V X7R 1206
+10,CL21B104KBCNNNC,Samsung Electro-Mechanics,C1 C3,100nF 50V X7R 0805
+10,RC0805FR-0710KL,Yageo,R1-R4,10k 1% 0805
+10,RC0805FR-07100KL,Yageo,R5-R8,100k 1% 0805
+10,RC0805FR-074K7L,Yageo,R9 R10 (DNP),4.7k 1% 0805 - optional I2C pull-ups
+14,22-05-3021,Molex,J1 J4 J5 J6 J7 J9 J10,KK 254 2-pin RA header
+2,XT30PW-M,AMASS,J2,XT30 RA PCB male
+2,SM04B-SRSS-TB(LF)(SN),JST,J8,Qwiic JST SH 4-pin side entry
+2,1979,Adafruit,J40,2x20 extra-tall stacking header
+14,22-01-3027,Molex,Cable: KK 254 housings,KK 254 2-pin crimp housing
+40,0008500160,Molex,Cable: KK 254 crimps,KK 254 crimp terminal 22-30 AWG tin

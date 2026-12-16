@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.FCStd1
+*.FCBak
+*.FCStd.lock
+*.lck
+*.stl
+*.step
+*.stp
+*.3mf
+*.gcode

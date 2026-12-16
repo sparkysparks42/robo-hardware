@@ -1,0 +1,17 @@
+Line,References,Qty per board,Description,Value,Package / footprint,Manufacturer,Manufacturer part number,Alternates / notes,Place
+1,A1 A2,2,Brushed DC motor driver carrier (MAX14870),Pololu #2961,2x 1x5 0.1in headers (robo:Pololu_MAX14870_Carrier),Pololu,2961,Solder FLUSH to the PCB (slide the header's plastic spacer off); carrier must stay under ~7 mm,THT top
+2,U1,1,Current/voltage monitor I2C (used for bus voltage only),INA226,VSSOP/MSOP-10 3x3 mm 0.5 mm pitch,Texas Instruments,INA226AIDGSR,INA226AIDGST (small reel),SMD top
+3,U2,1,LDO regulator 3.3 V 800 mA,LD1117S33TR,SOT-223-3 (tab = VOUT),STMicroelectronics,LD1117S33TR,AMS1117-3.3 (same pinout 1 GND / 2 OUT / 3 IN; not sold by DigiKey),SMD top
+4,Q1 Q2,2,Dual N-channel logic-level MOSFET 20 V,NTMD6N02R2G,SOIC-8 standard dual pinout,onsemi,NTMD6N02R2G,"Diodes DMN2041LSD-13 or AOS AO4800B (both checked: same pinout, RDS(on) rated at VGS=2.5 V). AO4800 / FDS6898A obsolete. Do NOT accept AOSD32334C (rated at 4.5 V only)",SMD top
+5,D1 D2 D3 D4,4,Schottky diode 40 V 1 A (flyback),SS14,SMA / DO-214AC,Vishay,SS14-E3/61T,Any SS14 / B140 / 1N5819 in SMA (cathode band = pad 1),SMD top
+6,C2 C6,2,Aluminium electrolytic SMD low-profile,100 uF 25 V,8 x 6.2 mm (CP_Elec_8x6.2),Panasonic,EEE-FK1E101AP,"Alts: EEE-FK1E101P (same size), Wurth 865080449011 (8 x 6.5 mm). Schematic value says 35 V but no 100 uF/35 V part exists in 8 x 6.2 mm; 25 V is ~1.8x the 13.6 V battery max. Do NOT accept EEE-FK1E101XP / -SP (6.3 mm) or EEE-FK1V101P (8 x 10.2 mm - too tall under a HAT)",SMD top
+7,C5,1,Tantalum capacitor (LDO output - needs ESR),22 uF 10 V,EIA 3528-21 (case B),KEMET,T491B226K010AT,"Polarised: pad 1 = +. Do not swap for a ceramic (AMS1117 stability)",SMD top
+8,C4,1,MLCC X7R,10 uF 16 V,1206,Samsung,CL31B106KOHNNNE,Any 10 uF >=16 V X5R/X7R 1206,SMD top
+9,C1 C3,2,MLCC X7R,100 nF 50 V,0805,Samsung,CL21B104KBCNNNC,Any 100 nF >=50 V X7R 0805,SMD top
+10,R1 R2 R3 R4,4,Thick-film resistor 1%,10 k,0805,Yageo,RC0805FR-0710KL,Any 10 k 1% 0805,SMD top
+11,R5 R6 R7 R8,4,Thick-film resistor 1%,100 k,0805,Yageo,RC0805FR-07100KL,Any 100 k 1% 0805,SMD top
+12,R9 R10,0 (DNP),Thick-film resistor 1% - I2C pull-ups DO NOT PLACE,4.7 k,0805,Yageo,RC0805FR-074K7L,Optional: fit only if a long Qwiic chain needs stronger pull-ups,DNP
+13,J1 J4 J5 J6 J7 J9 J10,7,Wire-to-board header right-angle 2-pin 2.54 mm friction lock,KK 254,robo:Molex_KK-254_22-05-3021 (RA),Molex,22-05-3021,J1 5V in / J4 J5 fans / J6 J7 motors / J9 aux 5V / J10 aux 3V3; pin 1 = supply (+) on J1 J4 J5 J9 J10,THT top
+14,J2,1,Battery connector XT30 right-angle PCB male,XT30PW-M,AMASS XT30PW-M footprint,AMASS,XT30PW-M,Pad 1 = BAT- / pad 2 = BAT+ (matches silkscreen),THT top
+15,J8,1,Qwiic / JST SH 4-pin 1.0 mm side-entry,SM04B-SRSS-TB,JST SH 1x04 + 2 MP,JST,SM04B-SRSS-TB(LF)(SN),Pin 1 GND / 2 3V3 / 3 SDA / 4 SCL (SparkFun Qwiic order),SMD top
+16,J40,1,2x20 extra-tall stacking header (female body + long pins),2x20 2.54 mm,PinSocket_2x20 (mounted on BOTTOM),Adafruit,1979,"Insert from the BOTTOM: female body plugs onto the Pi, pins come up through the top as male pins for the next HAT; solder on the top side",THT bottom

@@ -1,0 +1,7 @@
+# KiCad per-user / generated state
+*.kicad_prl
+*-backups/
+fp-info-cache
+_autosave-*
+*.lck
+.history/

@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "robo")(type "KiCad")(uri "${KIPRJMOD}/robo.kicad_sym")(options "")(descr "Robo motor/power PCB symbols"))
+)
