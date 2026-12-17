@@ -65,7 +65,7 @@ A mix of **M2.5, M3 and M4** screws of varying lengths. Known so far:
 | E2 | 1 | Pi cooler, Pi 5 | Raspberry Pi 5 Active Cooler | Fan controlled by the Pi |
 | E2a | 1 | Pi cooler, Pi 4 | **Geekworm P165-A embedded heatsink with fan, 8 mm** ([Amazon B07Z3Q417K](https://www.amazon.com/dp/B07Z3Q417K)) | Fan plugged into the **5 V and GND pins of a spare servo output on the Auto pHAT** (E5), so it runs whenever the hat has 5 V; not software-controlled |
 | E3 | 1 | microSD card | **SanDisk 64 GB Extreme PRO microSDXC**, A2, U3/V30 ([Amazon B09X7BYSFG](https://www.amazon.com/dp/B09X7BYSFG)) | |
-| E4 | 1 | Edge TPU (optional) | **Google Coral USB Accelerator** | Discontinued by Google — buy while available. Software falls back to the CPU without it |
+| E4 | 1 | Edge TPU (optional) | **Google Coral USB Accelerator** ([Seeed Studio product page](https://www.seeedstudio.com/Coral-USB-Accelerator-p-2899.html), for reference) | Discontinued by Google — buy while available. Software falls back to the CPU without it |
 
 ### 2.2 HATs
 
