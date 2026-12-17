@@ -17,14 +17,14 @@ GPIO pins, boot settings, calibration) is in `robo-software/hardware/HARDWARE.md
 
 | # | Qty | Item | Part | Notes |
 |---|---|---|---|---|
-| M1 | 1 | Tracked chassis kit, **single layer** | **Hiwonder Suspension Track Chassis** (Amazon ASIN B0CPJFY3BS; [hiwonder.com](https://www.hiwonder.com/products/suspended-shock-absorbing-tracked-chassis?variant=40378709835863)) — 27.3 × 19.3 × 9.4 cm, 1.4 kg, 10 kg payload, 35° climb | The kit's STM32 controller is **not used**; it would work, but Robo drives the motors from its own HAT (E6) |
+| M1 | 1 | Tracked chassis kit, **single layer** | **Hiwonder Suspension Track Chassis** ([Amazon B0CPJFY3BS](https://www.amazon.com/dp/B0CPJFY3BS); [hiwonder.com](https://www.hiwonder.com/products/suspended-shock-absorbing-tracked-chassis?variant=40378709835863)) — 27.3 × 19.3 × 9.4 cm, 1.4 kg, 10 kg payload, 35° climb | The kit's STM32 controller is **not used**; it would work, but Robo drives the motors from its own HAT (E6) |
 | M2 | 2 | Drive motor (in M1) | Hiwonder **520 encoder DC gear motor**, 12 V, 45:1, 150 ±10 rpm, stall 1.5 A / 0.5 N·m, 6 mm D-shaft, Hall encoder | One per side. Encoders read by the Auto pHAT (E5) |
 
 ### 1.2 Pan/tilt head
 
 | # | Qty | Item | Part | Notes |
 |---|---|---|---|---|
-| M3 | 1 | Pan/tilt kit | **Adafruit Mini Pan-Tilt Kit, #1968** — needs hand modifications (write-up **TBD**). Alternative: **Adafruit #1967** (pre-built) | Carries the camera, 8×8 ToF, IR LEDs and laser via the printed `cameramount.FCStd` |
+| M3 | 1 | Pan/tilt kit | **Adafruit Mini Pan-Tilt Kit, [#1968](https://www.adafruit.com/product/1968)** — needs hand modifications (write-up **TBD**). Alternative: **Adafruit [#1967](https://www.adafruit.com/product/1967)** (pre-built) | Carries the camera, 8×8 ToF, IR LEDs and laser via the printed `cameramount.FCStd` |
 | M4 | 2 | Servo horns + screws | Come with the servos (E13) | |
 
 ### 1.3 3D-printed parts (FreeCAD sources in `CAD/`)
@@ -63,7 +63,7 @@ A mix of **M2.5, M3 and M4** screws of varying lengths. Known so far:
 |---|---|---|---|---|
 | E1 | 1 | Single-board computer | **Raspberry Pi 5, 16 GB** (robot2) | Pi 4 with ≥ 4 GB also supported (robot1) |
 | E2 | 1 | Pi cooler | Raspberry Pi 5 Active Cooler (or heatsink + fan) | |
-| E3 | 1 | microSD card | **SanDisk 64 GB Extreme PRO microSDXC**, A2, U3/V30 (Amazon ASIN B09X7BYSFG) | |
+| E3 | 1 | microSD card | **SanDisk 64 GB Extreme PRO microSDXC**, A2, U3/V30 ([Amazon B09X7BYSFG](https://www.amazon.com/dp/B09X7BYSFG)) | |
 | E4 | 1 | Edge TPU (optional) | **Google Coral USB Accelerator** | Discontinued by Google — buy while available. Software falls back to the CPU without it |
 
 ### 2.2 HATs
@@ -78,39 +78,39 @@ A mix of **M2.5, M3 and M4** screws of varying lengths. Known so far:
 
 | # | Qty | Item | Part | Notes |
 |---|---|---|---|---|
-| E9 | 2 | Floor / obstacle ToF | **Adafruit VL53L4CD, #5396** | Front, pitched down |
-| E10 | 1 | 8×8 ToF | **SparkFun Qwiic Mini ToF Imager VL53L5CX, SEN-19013** | On the head |
-| E11 | 1 | Camera | **INNO-MAKER CAM-MIPI9281RAW-V2** (OV9281 mono global shutter), stock 2.8 mm lens (Amazon ASIN B09WTP5GZH — listing has variants) | Manual: `datasheets/CAM-MIPIOV9281-V2-User-Manual-V1.2.pdf` |
-| E11a | 1 | Camera cable, Pi 5 | **ZDE CSI FPC cable, 15 ↔ 22 pin, 30 cm** (2-pack; Amazon ASIN B0DQBHNT9C) | |
-| E11b | 1 | Camera cable, Pi 4 | **Raspberry Pi camera cable, 15 ↔ 15 pin, 50 cm** (6-pack; Amazon ASIN B089LM5D1T) | 50 cm because it is **folded to reverse the pinout**, which uses up length |
+| E9 | 2 | Floor / obstacle ToF | **Adafruit VL53L4CD, [#5396](https://www.adafruit.com/product/5396)** | Front, pitched down |
+| E10 | 1 | 8×8 ToF | **SparkFun Qwiic Mini ToF Imager VL53L5CX, [SEN-19013](https://www.sparkfun.com/sparkfun-qwiic-mini-tof-imager-vl53l5cx.html)** | On the head |
+| E11 | 1 | Camera | **INNO-MAKER CAM-MIPI9281RAW-V2** (OV9281 mono global shutter), stock 2.8 mm lens ([Amazon B09WTP5GZH](https://www.amazon.com/dp/B09WTP5GZH) — listing has variants) | Manual: `datasheets/CAM-MIPIOV9281-V2-User-Manual-V1.2.pdf` |
+| E11a | 1 | Camera cable, Pi 5 | **ZDE CSI FPC cable, 15 ↔ 22 pin, 30 cm** (2-pack; [Amazon B0DQBHNT9C](https://www.amazon.com/dp/B0DQBHNT9C)) | |
+| E11b | 1 | Camera cable, Pi 4 | **Raspberry Pi camera cable, 15 ↔ 15 pin, 50 cm** (6-pack; [Amazon B089LM5D1T](https://www.amazon.com/dp/B089LM5D1T)) | 50 cm because it is **folded to reverse the pinout**, which uses up length |
 
 ### 2.4 Head actuators and lights
 
 | # | Qty | Item | Part | Notes |
 |---|---|---|---|---|
-| E13 | 2 | Pan / tilt servos | **SG90 9 g micro servo** (3-pack; Amazon ASIN B0FJQZSFMS). Alternative: **Adafruit #169** (TowerPro SG92R, same size) | **Known issue: the pan servo oscillates.** Replacement bought: **Adafruit #1143** (metal gear) — may need mechanical mods to fit; not fitted yet. A servo change means redoing the head calibration (`robo-software/hardware/head_calibration_procedure.md`) |
-| E14 | 2 | IR LED boards | From the **Weewooday OV5647 IR night camera kit, 2 sets** (Amazon ASIN B08QFN1XDH) — only the LED boards are used | 4 boards per kit, so 2 spares. Plug into HAT J4 / J5 |
-| E15 | 1 | Laser | **HiLetgo 5 V 650 nm 5 mW red dot laser, 6 mm head** (10-pack; Amazon ASIN B071FT9HSV) | In `laser-mount.FCStd`; plugs into HAT J9 |
+| E13 | 2 | Pan / tilt servos | **SG90 9 g micro servo** (3-pack; [Amazon B0FJQZSFMS](https://www.amazon.com/dp/B0FJQZSFMS)). Alternative: **Adafruit [#169](https://www.adafruit.com/product/169)** (TowerPro SG92R, same size) | **Known issue: the pan servo oscillates.** Replacement bought: **Adafruit [#1143](https://www.adafruit.com/product/1143)** (metal gear) — may need mechanical mods to fit; not fitted yet. Earlier candidate: [Amazon B0BWJ4RKGV](https://www.amazon.com/dp/B0BWJ4RKGV). A servo change means redoing the head calibration (`robo-software/hardware/head_calibration_procedure.md`) |
+| E14 | 2 | IR LED boards | From the **Weewooday OV5647 IR night camera kit, 2 sets** ([Amazon B08QFN1XDH](https://www.amazon.com/dp/B08QFN1XDH)) — only the LED boards are used | 4 boards per kit, so 2 spares. Plug into HAT J4 / J5 |
+| E15 | 1 | Laser | **HiLetgo 5 V 650 nm 5 mW red dot laser, 6 mm head** (10-pack; [Amazon B071FT9HSV](https://www.amazon.com/dp/B071FT9HSV)) | In `laser-mount.FCStd`; plugs into HAT J9 |
 
 ### 2.5 Audio
 
 | # | Qty | Item | Part | Notes |
 |---|---|---|---|---|
-| E16 | 1 | USB microphone | **Youmi mini USB 2.0 microphone** (Amazon ASIN B01MQ2AA0X) | The software finds it by its USB name, "USB PnP Sound Device"; check a substitute reports the same |
+| E16 | 1 | USB microphone | **Youmi mini USB 2.0 microphone** ([Amazon B01MQ2AA0X](https://www.amazon.com/dp/B01MQ2AA0X)) | The software finds it by its USB name, "USB PnP Sound Device"; check a substitute reports the same |
 | E16a | 1 | USB extension, ~1 ft, A male → A female | Model **TBD** | Brings the mic up to the top of the robot |
-| E17 | 1 | USB speaker | **Mini USB stereo speaker** (Amazon ASIN B075M7FHM1); same speaker as **SparkFun Mini USB Stereo Speaker** and **Adafruit #3369** | |
+| E17 | 1 | USB speaker | **Mini USB stereo speaker** ([Amazon B075M7FHM1](https://www.amazon.com/dp/B075M7FHM1)); same speaker as **[SparkFun Mini USB Stereo Speaker](https://www.sparkfun.com/mini-usb-stereo-speaker.html)** and **Adafruit [#3369](https://www.adafruit.com/product/3369)** | |
 
 ### 2.6 Power
 
 | # | Qty | Item | Part | Notes |
 |---|---|---|---|---|
-| E18 | 4 (Pi 5) / 2 (Pi 4) | Battery packs | **Tenergy 12 V 2000 mAh NiMH, bare leads**, 10 cells in series (2-pack; Amazon ASIN B09LX94XM7) | All in **parallel**. Pi 5: 4 packs, 8000 mAh, about **2 h**. Pi 4: 2 packs, 4000 mAh, about **2 h** |
+| E18 | 4 (Pi 5) / 2 (Pi 4) | Battery packs | **Tenergy 12 V 2000 mAh NiMH, bare leads**, 10 cells in series (2-pack; [Amazon B09LX94XM7](https://www.amazon.com/dp/B09LX94XM7)) | All in **parallel**. Pi 5: 4 packs, 8000 mAh, about **2 h**. Pi 4: 2 packs, 4000 mAh, about **2 h** |
 | E19 | 1 | Parallel battery harness → XT30U-F | Wire gauge **TBD** | Feeds HAT J2 and the buck. No fuse yet — consider adding one |
-| E20 | 1 | 5 V buck regulator | **UCTRONICS 9–36 V → 5 V 5 A buck, dual USB-A output** (Amazon ASIN B07XXWQ49N) | One regulator for the whole robot, no USB-PD. **Little headroom:** see note below |
+| E20 | 1 | 5 V buck regulator | **UCTRONICS 9–36 V → 5 V 5 A buck, dual USB-A output** ([Amazon B07XXWQ49N](https://www.amazon.com/dp/B07XXWQ49N)) | One regulator for the whole robot, no USB-PD. **Little headroom:** see note below |
 | E21 | 1 | Pi power cable | **USB-A → USB-C, 6"** (standard) | Buck → Pi |
 | E22 | 1 | Auto pHAT 5 V feed | **TBD** — part of the hat modification (§2.8, H3) | |
 | E23 | 1 | 5 V lead, buck → motor HAT J1 | KK 254 2-pin (E7) | |
-| E24 | 1 | Charger | **14 V 2 A DC power supply, UL listed, 10 DC tips** (Amazon ASIN B08Z39PTQM) | See note below. Charging connector on the robot **TBD** |
+| E24 | 1 | Charger | **14 V 2 A DC power supply, UL listed, 10 DC tips** ([Amazon B08Z39PTQM](https://www.amazon.com/dp/B08Z39PTQM)) | See note below. Charging connector on the robot **TBD** |
 
 **Buck headroom (E20).** 5 A is enough for the robot's typical draw but leaves little margin at peaks. Rough
 estimates, not measurements: Pi 5 under load 1.5–2.5 A, Coral up to ~0.5 A, speaker 0.2–0.5 A at volume, camera
