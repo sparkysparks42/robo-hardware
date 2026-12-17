@@ -1,4 +1,5 @@
 *.FCStd binary
+*.fcstd binary
 *.pdf binary
 *.png binary
 *.zip binary
