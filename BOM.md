@@ -150,13 +150,7 @@ The Auto pHAT (E5) is not used stock. Do these before fitting it.
 
 ---
 
-## 3. Charge dock
-
-Deferred. `CAD/charge-dock*.FCStd` are untracked drafts.
-
----
-
-## 4. Open items
+## 3. Open items
 
 1. **Write-ups:** Auto pHAT mods (§2.8: H2 method, H3 power input, H4 interrupt); pan/tilt kit hand mods (M3) and
    whether its own servos or the SG90s are fitted; wheel-adapter fix for the treads (P6); fitting the #1143 servos.
@@ -168,4 +162,3 @@ Deferred. `CAD/charge-dock*.FCStd` are untracked drafts.
 5. **Measure the 5 V rail under peak load** (E20 note).
 6. **Small parts:** mic USB extender, encoder connector, Qwiic and servo lead lengths, print settings.
 7. **Fasteners:** sizes and counts — last.
-8. **Charge dock:** deferred.
