@@ -49,7 +49,7 @@ A mix of **M2.5, M3 and M4** screws of varying lengths. Known so far:
 
 | # | Qty | Item | Notes |
 |---|---|---|---|
-| F1 | 4 | M2.5 × 16 mm standoff, Pi → motor HAT | 16 mm clears the Pi 5 Active Cooler |
+| F1 | 4 | M2.5 standoff, Pi → motor HAT | Pi 5: 16 mm, clears the Active Cooler. Pi 4 with the P165-A: length **TBD** |
 | F2 | 4 | M2.5 standoffs, motor HAT → Auto pHAT | Length **TBD** |
 | F3 | TBD | M2.5 / M3 / M4 screws: printed parts, sensor boards, body to chassis | Sizes and counts **TBD** |
 
@@ -62,7 +62,8 @@ A mix of **M2.5, M3 and M4** screws of varying lengths. Known so far:
 | # | Qty | Item | Part | Notes |
 |---|---|---|---|---|
 | E1 | 1 | Single-board computer | **Raspberry Pi 5, 16 GB** (robot2) | Pi 4 with ≥ 4 GB also supported (robot1) |
-| E2 | 1 | Pi cooler | Raspberry Pi 5 Active Cooler (or heatsink + fan) | |
+| E2 | 1 | Pi cooler, Pi 5 | Raspberry Pi 5 Active Cooler | Fan controlled by the Pi |
+| E2a | 1 | Pi cooler, Pi 4 | **Geekworm P165-A embedded heatsink with fan, 8 mm** ([Amazon B07Z3Q417K](https://www.amazon.com/dp/B07Z3Q417K)) | Fan plugged into the **5 V and GND pins of a spare servo output on the Auto pHAT** (E5), so it runs whenever the hat has 5 V; not software-controlled |
 | E3 | 1 | microSD card | **SanDisk 64 GB Extreme PRO microSDXC**, A2, U3/V30 ([Amazon B09X7BYSFG](https://www.amazon.com/dp/B09X7BYSFG)) | |
 | E4 | 1 | Edge TPU (optional) | **Google Coral USB Accelerator** | Discontinued by Google — buy while available. Software falls back to the CPU without it |
 
