@@ -71,7 +71,7 @@ A mix of **M2.5, M3 and M4** screws of varying lengths. Known so far:
 
 | # | Qty | Item | Part | Notes |
 |---|---|---|---|---|
-| E5 | 1 | Servo / IMU / encoder HAT | **SparkFun Auto pHAT for Raspberry Pi** (PCA9685 servo driver, ICM-20948 IMU, dual encoder reader) | **Modified** — see §2.8. The IMU is this board's; no separate IMU |
+| E5 | 1 | Servo / IMU / encoder HAT | **[SparkFun Auto pHAT for Raspberry Pi](https://www.sparkfun.com/sparkfun-auto-phat-for-raspberry-pi.html)** (PCA9685 servo driver, ICM-20948 IMU, dual encoder reader) | **Modified** — see §2.8. The IMU is this board's; no separate IMU |
 | E6 | 1 | Motor / power HAT | **Robo motor HAT rev A** (custom) | Order from `pcb/production/revA/`. Carries both motor drivers and the battery-voltage monitor |
 | E7 | — | HAT mating connectors | 7× Molex 22-01-3027, 14× 08-50-0160 crimps, 1× AMASS XT30U-F, Qwiic cables | Listed in `pcb/production/revA/README.md` |
 | E8 | TBD | 40-pin stacking extenders (build up the Pi / HAT stack) | **Frienda 2×20 extra-tall female stacking header, 0.1" pitch** (8-pack; [Amazon B084Q4W1PW](https://www.amazon.com/dp/B084Q4W1PW)) | Plug-in risers between boards to gain height; separate from the motor HAT's soldered-in J40. Number per robot and where they go **TBD** |
