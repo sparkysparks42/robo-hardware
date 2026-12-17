@@ -156,6 +156,5 @@ The Auto pHAT (E5) is not used stock. Do these before fitting it.
    whether its own servos or the SG90s are fitted; wheel-adapter fix for the treads (P6); fitting the #1143 servos.
 2. **Charging connector** on the robot, and whether there is a power switch.
 3. **Battery harness** wire gauge; consider a fuse.
-4. **Measure the 5 V rail under peak load** (E20 note).
-5. **Small parts:** mic USB extender, encoder connector, Qwiic and servo lead lengths, print settings.
-6. **Fasteners:** sizes and counts — last.
+4. **Small parts:** mic USB extender, encoder connector, Qwiic and servo lead lengths, print settings.
+5. **Fasteners:** sizes and counts — last.
