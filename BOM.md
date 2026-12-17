@@ -156,9 +156,6 @@ The Auto pHAT (E5) is not used stock. Do these before fitting it.
    whether its own servos or the SG90s are fitted; wheel-adapter fix for the treads (P6); fitting the #1143 servos.
 2. **Charging connector** on the robot, and whether there is a power switch.
 3. **Battery harness** wire gauge; consider a fuse.
-4. **Check the charger's current limit:** confirm the 14 V supply holds about 2 A as its voltage droops, rather
-   than shutting down or cycling. With the Pi drawing less than 0.6 A (off or idle), more current goes into the
-   packs (up to ~1 A each with 2 packs), and a weaker pack in parallel takes more than its share.
-5. **Measure the 5 V rail under peak load** (E20 note).
-6. **Small parts:** mic USB extender, encoder connector, Qwiic and servo lead lengths, print settings.
-7. **Fasteners:** sizes and counts — last.
+4. **Measure the 5 V rail under peak load** (E20 note).
+5. **Small parts:** mic USB extender, encoder connector, Qwiic and servo lead lengths, print settings.
+6. **Fasteners:** sizes and counts — last.
